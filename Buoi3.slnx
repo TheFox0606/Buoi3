@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Bai02/Bai02.csproj" />
+  <Project Path="Buoi3/Buoi3.csproj" />
+  <Project Path="Buoi3_B03/Buoi3_B03.csproj" Id="8ee38e2d-3962-4d6e-a8e0-1f4542c388ec" />
+  <Project Path="Buoi3_B2/Buoi3_B2.csproj" Id="85908a0a-d457-43d1-9d74-9fb96ff8a1ed" />
+</Solution>
